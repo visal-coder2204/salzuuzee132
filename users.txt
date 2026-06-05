@@ -1,0 +1,12 @@
+{"username":"Visal","password":"sal","email":"Visal11@gmail.com","gender":"Male"}
+{"username":"Visal","password":"123456789j","email":"Visal@gmail.com","gender":"Male"}
+{"username":"a","password":"111","email":"","gender":"Male"}
+{"username":"Hi","password":"22","email":"HI@gmail.com","gender":"Male"}
+{"username":"Visal","password":"123456789","email":"Visal@gmail.com","gender":"Male"}
+{"username":"Visal ","password":"2204","email":"Visal@gmail.com","gender":"Male"}
+{"username":"Visal ","password":"1234567","email":"Visal@gmail.com","gender":"Male"}
+{"username":"Visal ","password":"1234567","email":"Visal@gmail.com","gender":"Male"}
+{"username":"Visal ","password":"123","email":"v@gmail.com","gender":"Male"}
+{"username":"SokChan","password":"123","email":"salteze2233@gmail.com","gender":"Male"}
+{"username":"a","password":"1","email":"","gender":"Male"}
+{"username":"Visal Em ","password":"123456789","email":"salteze2233@gmail.com","gender":"Male"}
